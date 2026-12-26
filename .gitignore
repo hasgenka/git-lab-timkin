@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE и редакторы
+.idea/
+.vscode/
+.vs/
+
+# Windows и временные файлы Office
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+
+# Скомпилированные файлы и архивы
+*.exe
+*.zip
+*.rar
+*.7z
